@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>勤益科技大學 - 資訊管理系</title>
+  <style>
+    :root{--accent:#0b74de;--bg:#f6f8fb;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Noto Sans TC','Helvetica Neue',Arial,'Microsoft JhengHei',sans-serif;background:var(--bg);color:#14213d}
+    header{background:linear-gradient(90deg,var(--accent),#1469b9);color:white;padding:18px 20px}
+    .container{max-width:1100px;margin:0 auto}
+    .brand{font-weight:700;font-size:20px}
+    nav{display:flex;gap:12px;align-items:center;margin-top:10px}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;padding:8px 12px;border-radius:8px}
+    nav a:hover,nav a.active{background:rgba(255,255,255,0.12)}
+
+    .hero{padding:44px 20px;background:linear-gradient(180deg,rgba(255,255,255,0.04),transparent)}
+    .hero h1{margin:0 0 8px;font-size:28px}
+    .hero p{margin:0;color:rgba(255,255,255,0.9)}
+
+    main{padding:28px 20px}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:20px}
+    .card{background:var(--card);padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(12,24,48,0.06)}
+
+    section h2{margin-top:0}
+    .admission-list li{margin:8px 0}
+    .faculty {display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+    .teacher{background:#fbfdff;padding:12px;border-radius:8px;border:1px solid #eef4fb}
+    footer{padding:20px;text-align:center;color:#5b6b85;font-size:14px}
+
+    .notice-list li{margin:10px 0}
+
+    /* responsive */
+    @media (max-width:880px){.grid{grid-template-columns:1fr}.brand{font-size:18px}nav{flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <div class="brand">勤益科技大學 · 資訊管理系</div>
+          <div style="font-size:12px;opacity:0.9">創新、實作、就業導向</div>
+        </div>
+        <nav id="mainNav">
+          <a href="#admissions">招生訊息</a>
+          <a href="#home" class="active">首頁</a>
+          <a href="#about">關於本系</a>
+          <a href="#faculty">師資介紹</a>
+          <a href="#curriculum">課程資訊</a>
+          <a href="https://www.ncut.edu.tw" target="_blank" rel="noopener noreferrer">勤益科技大學官網</a>
+        </nav>
+      </div>
+
+      <div class="hero">
+        <h1>歡迎來到勤益科大資管系</h1>
+        <p>本系著重於資訊系統、資料科學與企業應用，培育具實務能力與跨領域素養的人才。</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <div>
+        <section id="home" class="card">
+          <h2>最新公告</h2>
+          <ul class="notice-list">
+            <li>🎄 聖誕活動即將登場！ — 12/20 舉辦系學會聖誕晚會，歡迎同學踴躍參加。</li>
+            <li>📝 證照考試報名開放中 — 涵蓋 TQC、Python、網路相關證照，請同學記得報名。</li>
+            <li>📢 最新消息將陸續公布，請密切留意本頁面！</li>
+          </ul>
+        </section>
+
+        <section id="admissions" class="card">
+          <h2>招生訊息</h2>
+          <p>勤益科大資管系提供多元入學管道，著重培養學生資訊管理專業能力、跨領域溝通能力與企業實務經驗。</p>
+          <ul class="admission-list">
+            <li>📘 日間部四技資訊管理系 — 培育企業資訊系統專業人才</li>
+            <li>🌙 進修部 — 彈性課程、適合在職進修</li>
+            <li>⭐ 特色課程：AI、物聯網、大數據分析、雲端服務</li>
+            <li>🏆 豐富獎學金制度、企業實習合作</li>
+            <li>🔗 <a href="#">最新招生簡章</a></li>
+          </ul>
+        </section>
+
+        <section id="about" class="card">
+          <h2>關於本系</h2>
+          <p>資訊管理系致力於整合資訊科技與管理知識，培養能協助企業運用資訊提升競爭力的人才。本系課程涵蓋技術、管理、資料分析三大領域。</p>
+          <ul>
+            <li>技術類：程式設計、資料庫、網頁前端、網路管理</li>
+            <li>管理類：企業管理、系統分析、專案管理</li>
+            <li>資料分析類：資料探勘、機器學習、視覺化分析</li>
+          </ul>
+          <p>學生具備企劃能力、邏輯思維、系統開發及跨領域整合能力，畢業後深受業界青睞。</p>
+        </section>
+
+        <section id="faculty" class="card">
+          <h2>師資介紹</h2>
+          <div class="faculty">
+            <div class="teacher">
+              <strong>陳志明 教授</strong>
+              <div>專長：資料庫設計、系統整合、雲端架構</div>
+            </div>
+            <div class="teacher">
+              <strong>林雅雯 副教授</strong>
+              <div>專長：AI、機器學習、深度學習</div>
+            </div>
+            <div class="teacher">
+              <strong>張博文 副教授</strong>
+              <div>專長：資安、網路管理、滲透測試</div>
+            </div>
+            <div class="teacher">
+              <strong>黃子翔 助理教授</strong>
+              <div>專長：資料探勘、企業流程改造、ERP</div>
+            </div>
+          </div>
+        </section>
+
+        <section id="curriculum" class="card">
+          <h2>課程資訊</h2>
+          <p>課程分為四大領域，循序漸進培養學生的資訊整合能力與企業應用能力。</p>
+          <h3>📌 核心必修課程</h3>
+          <ol>
+            <li>程式設計（Python / C#）</li>
+            <li>資料庫系統</li>
+            <li>系統分析與設計</li>
+            <li>管理資訊系統</li>
+            <li>專案管理</li>
+          </ol>
+          <h3>📊 資料分析相關課程</h3>
+          <ul>
+            <li>資料探勘</li>
+            <li>機器學習導論</li>
+            <li>大數據分析</li>
+          </ul>
+          <h3>💡 實作與專題</h3>
+          <p>大四專題結合企業實務，由業師與教授共同指導，提升學生業界實作能力。</p>
+        </section>
+      </div>
+
+      <aside>
+        <div class="card">
+          <h3>快速連結</h3>
+          <ul>
+            <li><a href="#admissions">招生訊息</a></li>
+            <li><a href="#faculty">師資介紹</a></li>
+            <li><a href="#curriculum">課程資訊</a></li>
+            <li><a href="https://www.ncut.edu.tw" target="_blank" rel="noopener noreferrer">勤益科技大學官網</a></li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3>聯絡我們</h3>
+          <p>系辦公室：資管系大樓 2F<br>電話：+886-4-2332-3456<br>電子郵件：im-dept(at)cust.edu.tw</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">&copy; 勤益科技大學 資訊管理系 • 版權所有</div>
+  </footer>
+
+  <script>
+    // Animated page switching (修正版)
+    const sections = document.querySelectorAll('main section');
+    // 初始：全部隱藏
+    sections.forEach(sec => {
+      sec.style.display = 'none';
+      sec.style.opacity = 0;
+      sec.style.transition = 'opacity 0.35s';
+    });
+    // 顯示首頁 section
+    document.querySelector('section#home').style.display = 'block';
+    document.querySelector('section#home').style.opacity = 1;
+
+    // 點選導覽列切換頁面
+    document.querySelectorAll('nav a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        // nav active 樣式
+        document.querySelectorAll('nav a').forEach(x => x.classList.remove('active'));
+        a.classList.add('active');
+        const id = a.getAttribute('href').slice(1);
+        const target = document.getElementById(id);
+        // 淡出其他 section
+        sections.forEach(sec => {
+          sec.style.opacity = 0;
+          setTimeout(() => { sec.style.display = 'none'; }, 300);
+        });
+        // 淡入選到的 section
+        setTimeout(() => {
+          target.style.display = 'block';
+          target.style.opacity = 0;
+          setTimeout(() => { target.style.opacity = 1; }, 30);
+        }, 320);
+      });
+    });
+  </script>
+</body>
+</html>
